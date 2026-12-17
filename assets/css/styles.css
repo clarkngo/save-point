@@ -181,30 +181,37 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
   background: var(--heavy-bg); border-left: 4px solid var(--heavy);
   padding: .8rem 1rem; border-radius: 8px; margin-bottom: 1.25rem;
 }
-.count { color: var(--muted); font-size: .95rem; margin: 0 0 1rem; }
+.count { color: var(--muted); font-size: .95rem; margin: 0 auto 1rem; }
 
 /* Cards */
 .cards {
-  list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem;
+  list-style: none; margin: 0 auto; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem;
 }
+/* Each card is: art, title, platforms, description, chips, notes.
+   With subgrid, every card in a row shares the same row heights, so titles,
+   descriptions, chips and notes line up across neighbouring cards. */
 .card {
-  display: flex; flex-direction: column;
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto auto;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: var(--shadow); padding: 1.25rem 1.25rem 1rem;
+  box-shadow: var(--shadow);
   border-top: 4px solid var(--gentle);
   overflow: hidden;
 }
+@supports (grid-template-rows: subgrid) {
+  .card { grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+}
+.card > :not(.art) { margin-left: 1.25rem; margin-right: 1.25rem; }
 .card.weight-moderate { border-top-color: var(--moderate); }
 .card.weight-heavy { border-top-color: var(--heavy); }
 .art {
   display: block;
-  width: calc(100% + 2.5rem);
-  max-width: none;
+  width: 100%;
   height: auto;
   aspect-ratio: 460 / 215;
   object-fit: cover;
-  margin: -1.25rem -1.25rem 1rem;
+  margin: 0 0 1rem;
   background: var(--bg-alt);
 }
 .art-fallback {
@@ -219,13 +226,13 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
   font-weight: 800; font-size: 1.35rem; line-height: 1.15;
   text-shadow: 0 2px 10px rgba(0, 0, 0, .35);
 }
-.card-top { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; }
+.card-top { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; align-self: start; }
 .card h3 { margin: 0; font-size: 1.15rem; }
 .year { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
-.platforms { color: var(--muted); font-size: .85rem; margin: .2rem 0 .7rem; }
-.why { margin: 0 0 1rem; flex: 1; }
+.platforms { color: var(--muted); font-size: .85rem; margin-top: .2rem; margin-bottom: .7rem; }
+.why { margin-top: 0; margin-bottom: 1rem; }
 
-.chips { list-style: none; padding: 0; margin: 0 0 .8rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.chips { list-style: none; padding: 0; margin-top: 0; margin-bottom: .8rem; display: flex; flex-wrap: wrap; align-content: start; gap: .35rem; }
 .chip {
   font-size: .78rem; font-weight: 600;
   padding: .2rem .6rem; border-radius: 999px;
@@ -235,7 +242,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
 .chip.weight-moderate { background: var(--moderate-bg); color: var(--moderate); }
 .chip.weight-heavy { background: var(--heavy-bg); color: var(--heavy); }
 
-.notes { font-size: .88rem; border-top: 1px dashed var(--line); padding-top: .6rem; margin: 0; }
+.notes { font-size: .88rem; border-top: 1px dashed var(--line); padding-top: .6rem; margin-top: 0; margin-bottom: 1rem; align-self: start; }
 .notes.none { color: var(--muted); }
 .notes summary { cursor: pointer; font-weight: 600; color: var(--muted); }
 .notes ul { margin: .4rem 0 0; padding-left: 1.2rem; }
