@@ -33,3 +33,7 @@ If you'd rather open a pull request, add an entry to `assets/js/games.js`:
 ## Resources
 
 If you suggest a mental health resource, please link to the organization's own site and double-check phone numbers.
+
+## Updating the site
+
+When you change CSS or JS, bump the `?v=` number on the asset links in `index.html` so browsers fetch the new files instead of a cached copy.
