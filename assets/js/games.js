@@ -8,6 +8,8 @@
                "long"  (a longer or open-ended commitment)
   - intensity: "gentle" | "moderate" | "heavy"   (emotional weight, not difficulty)
   - notes:     content notes. Be specific and kind. Use [] if there are none worth flagging.
+  - art:       optional. Official store artwork URL (e.g. a Steam header image, 460x215).
+               Leave it out and the card shows a generated tile instead.
 
   Please describe games honestly and from your own play; don't copy store-page text.
 */
@@ -25,6 +27,7 @@ window.MOODS = [
 window.GAMES = [
   {
     title: "A Short Hike",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg",
     year: 2019,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["unwind", "win"],
@@ -35,6 +38,7 @@ window.GAMES = [
   },
   {
     title: "Celeste",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg",
     year: 2018,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["process", "win"],
@@ -45,6 +49,7 @@ window.GAMES = [
   },
   {
     title: "Spiritfarer",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/972660/header.jpg",
     year: 2020,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["process", "unwind"],
@@ -55,6 +60,7 @@ window.GAMES = [
   },
   {
     title: "Gris",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg",
     year: 2018,
     platforms: "PC, Switch, PlayStation, Xbox, mobile",
     moods: ["process", "unwind"],
@@ -65,6 +71,7 @@ window.GAMES = [
   },
   {
     title: "Hellblade: Senua's Sacrifice",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg",
     year: 2017,
     platforms: "PC, PlayStation, Xbox, Switch",
     moods: ["process"],
@@ -75,6 +82,7 @@ window.GAMES = [
   },
   {
     title: "Night in the Woods",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/481510/header.jpg",
     year: 2017,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["process", "lonely"],
@@ -85,6 +93,7 @@ window.GAMES = [
   },
   {
     title: "Stardew Valley",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
     year: 2016,
     platforms: "PC, Switch, PlayStation, Xbox, mobile",
     moods: ["unwind", "win", "lonely"],
@@ -95,6 +104,7 @@ window.GAMES = [
   },
   {
     title: "Unpacking",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/header.jpg",
     year: 2021,
     platforms: "PC, Switch, PlayStation, Xbox, mobile",
     moods: ["unwind", "create", "win"],
@@ -105,6 +115,7 @@ window.GAMES = [
   },
   {
     title: "Kind Words (lo fi chill beats to write to)",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1070710/header.jpg",
     year: 2019,
     platforms: "PC",
     moods: ["lonely"],
@@ -115,6 +126,7 @@ window.GAMES = [
   },
   {
     title: "Chicory: A Colorful Tale",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123450/header.jpg",
     year: 2021,
     platforms: "PC, Switch, PlayStation",
     moods: ["create", "process"],
@@ -125,6 +137,7 @@ window.GAMES = [
   },
   {
     title: "Before Your Eyes",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1082430/header.jpg",
     year: 2021,
     platforms: "PC (needs a webcam) and more",
     moods: ["process"],
@@ -135,6 +148,7 @@ window.GAMES = [
   },
   {
     title: "Journey",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/638230/header.jpg",
     year: 2012,
     platforms: "PC, PlayStation, mobile",
     moods: ["lonely", "unwind"],
@@ -145,6 +159,7 @@ window.GAMES = [
   },
   {
     title: "Tetris Effect: Connected",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/11d98bbb08ca8e16d015ae4a40b60920ae8dbe36/header.jpg",
     year: 2020,
     platforms: "PC, Switch, PlayStation, Xbox, VR",
     moods: ["focus", "unwind"],
@@ -165,6 +180,7 @@ window.GAMES = [
   },
   {
     title: "Dorfromantik",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/header.jpg",
     year: 2022,
     platforms: "PC, Switch and more",
     moods: ["focus", "unwind", "create"],
@@ -175,6 +191,7 @@ window.GAMES = [
   },
   {
     title: "Mini Motorways",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1127500/cb2bf5e828d15bf9c2fc46effd248badfccb3df2/header.jpg",
     year: 2021,
     platforms: "PC, Switch, mobile",
     moods: ["focus"],
@@ -185,6 +202,7 @@ window.GAMES = [
   },
   {
     title: "Sea of Solitude",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225590/header.jpg",
     year: 2019,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["process", "lonely"],
@@ -205,6 +223,7 @@ window.GAMES = [
   },
   {
     title: "Psychonauts 2",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/header.jpg",
     year: 2021,
     platforms: "PC, PlayStation, Xbox",
     moods: ["process", "win"],
@@ -225,6 +244,7 @@ window.GAMES = [
   },
   {
     title: "Venba",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1491670/header.jpg",
     year: 2023,
     platforms: "PC, Switch, PlayStation, Xbox",
     moods: ["process", "unwind"],
@@ -245,6 +265,7 @@ window.GAMES = [
   },
   {
     title: "Beat Saber",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620980/3067664ee110fed550f5c3a1b74340cabd7d53f0/header.jpg",
     year: 2019,
     platforms: "VR (Quest, PC VR, PlayStation VR/VR2)",
     moods: ["move", "focus", "win"],

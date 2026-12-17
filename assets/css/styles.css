@@ -193,9 +193,32 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   box-shadow: var(--shadow); padding: 1.25rem 1.25rem 1rem;
   border-top: 4px solid var(--gentle);
+  overflow: hidden;
 }
 .card.weight-moderate { border-top-color: var(--moderate); }
 .card.weight-heavy { border-top-color: var(--heavy); }
+.art {
+  display: block;
+  width: calc(100% + 2.5rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 460 / 215;
+  object-fit: cover;
+  margin: -1.25rem -1.25rem 1rem;
+  background: var(--bg-alt);
+}
+.art-fallback {
+  display: flex; align-items: center; justify-content: center;
+  padding: 1rem 1.5rem; text-align: center;
+  background:
+    radial-gradient(circle at 25% 20%, hsl(calc(var(--hue) + 40) 70% 80% / .7), transparent 55%),
+    linear-gradient(135deg, hsl(var(--hue) 45% 42%), hsl(calc(var(--hue) + 60) 50% 28%));
+  color: #fff;
+}
+.art-fallback span {
+  font-weight: 800; font-size: 1.35rem; line-height: 1.15;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .35);
+}
 .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; }
 .card h3 { margin: 0; font-size: 1.15rem; }
 .year { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }

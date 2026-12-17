@@ -13,6 +13,7 @@ If you'd rather open a pull request, add an entry to `assets/js/games.js`:
   title: "Game Title",
   year: 2024,
   platforms: "PC, Switch",
+  art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/<appid>/header.jpg", // optional
   moods: ["unwind", "win"],     // see MOODS at the top of games.js
   session: "bite",              // "bite" | "short" | "long"
   intensity: "gentle",          // "gentle" | "moderate" | "heavy" (emotional weight, not difficulty)

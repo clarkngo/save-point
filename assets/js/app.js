@@ -73,6 +73,33 @@
     return overlap * 10 - weight;
   }
 
+  // A calm generated tile for games without artwork (or if the image fails to load).
+  function fallbackArt(g) {
+    let h = 0;
+    for (const ch of g.title) h = (h * 31 + ch.charCodeAt(0)) % 360;
+    const tile = el("div", { class: "art art-fallback", "aria-hidden": "true" }, [
+      el("span", { text: g.title })
+    ]);
+    tile.style.setProperty("--hue", h);
+    return tile;
+  }
+
+  function artwork(g) {
+    if (!g.art) return fallbackArt(g);
+    const img = el("img", {
+      class: "art",
+      src: g.art,
+      alt: "",
+      loading: "lazy",
+      decoding: "async",
+      width: "460",
+      height: "215",
+      referrerpolicy: "no-referrer"
+    });
+    img.addEventListener("error", () => img.replaceWith(fallbackArt(g)), { once: true });
+    return img;
+  }
+
   function card(g) {
     const moodLabels = g.moods
       .map((id) => MOODS.find((m) => m.id === id))
@@ -86,6 +113,7 @@
       : el("p", { class: "notes none", text: "No major content notes" });
 
     return el("li", { class: `card weight-${g.intensity}` }, [
+      artwork(g),
       el("div", { class: "card-top" }, [
         el("h3", { text: g.title }),
         el("span", { class: "year", text: String(g.year) })

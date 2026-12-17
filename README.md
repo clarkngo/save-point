@@ -44,4 +44,4 @@ Nothing on this site is medical advice. If you're struggling, please reach out t
 
 ## License
 
-Code is released under the [MIT License](LICENSE). Written content (game descriptions, tips) is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Game names belong to their respective owners.
+Code is released under the [MIT License](LICENSE). Written content (game descriptions, tips) is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Game names and artwork belong to their respective owners; artwork is official store art loaded from Steam, not hosted in this repo.
