@@ -8,8 +8,11 @@
                "long"  (a longer or open-ended commitment)
   - intensity: "gentle" | "moderate" | "heavy"   (emotional weight, not difficulty)
   - notes:     content notes. Be specific and kind. Use [] if there are none worth flagging.
-  - art:       optional. Official store artwork URL (e.g. a Steam header image, 460x215).
+  - art:       optional. Official artwork URL from the game's store or publisher
+               (e.g. a Steam header image, 460x215, or a Nintendo store image).
                Leave it out and the card shows a generated tile instead.
+  - artPosition: optional CSS object-position if the default center crop cuts off
+               something important, e.g. "center top".
 
   Please describe games honestly and from your own play; don't copy store-page text.
 */
@@ -170,6 +173,7 @@ window.GAMES = [
   },
   {
     title: "Alto's Odyssey",
+    art: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2837600/ss_a48635656dc7e04bb4d732ba26e6c94409237878.600x338.jpg",
     year: 2018,
     platforms: "Mobile, PC, Switch, PlayStation, Xbox",
     moods: ["focus", "unwind"],
@@ -213,6 +217,7 @@ window.GAMES = [
   },
   {
     title: "Animal Crossing: New Horizons",
+    art: "https://assets.nintendo.com/image/upload/c_fill,w_920/q_auto/f_auto/store/software/switch/70010000027619/9989957eae3a6b545194c42fec2071675c34aadacd65e6b33fdfe7b3b6a86c3a",
     year: 2020,
     platforms: "Switch",
     moods: ["unwind", "create", "lonely"],
@@ -234,6 +239,8 @@ window.GAMES = [
   },
   {
     title: "Minecraft",
+    art: "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/About-Minecraft_Featured-Image-0_570x321.jpg",
+    artPosition: "center top",
     year: 2011,
     platforms: "PC, Switch, PlayStation, Xbox, mobile",
     moods: ["create", "unwind", "lonely"],
@@ -255,6 +262,8 @@ window.GAMES = [
   },
   {
     title: "Ring Fit Adventure",
+    art: "https://assets.nintendo.com/image/upload/c_fill,w_920/q_auto/f_auto/ncom/en_US/products/games/switch/ring-fit-adventure/110583-switch-ring-fit-adventure-ss-1-1280x720",
+    artPosition: "center top",
     year: 2019,
     platforms: "Switch",
     moods: ["move", "win"],

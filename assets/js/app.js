@@ -96,6 +96,7 @@
       height: "215",
       referrerpolicy: "no-referrer"
     });
+    if (g.artPosition) img.style.objectPosition = g.artPosition;
     img.addEventListener("error", () => img.replaceWith(fallbackArt(g)), { once: true });
     return img;
   }
