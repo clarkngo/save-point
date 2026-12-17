@@ -1,0 +1,62 @@
+name: Suggest a game
+description: Recommend a game for Save Point
+title: "[Game] "
+labels: ["game suggestion"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Game title
+    validations:
+      required: true
+  - type: input
+    id: platforms
+    attributes:
+      label: Platforms
+      placeholder: PC, Switch, PlayStation…
+  - type: checkboxes
+    id: moods
+    attributes:
+      label: Which moods does it fit?
+      options:
+        - label: I need to unwind
+        - label: I feel lonely
+        - label: I'm carrying something heavy
+        - label: My brain won't settle
+        - label: I need a small win
+        - label: I want to make something
+        - label: I want to move my body
+  - type: dropdown
+    id: session
+    attributes:
+      label: Time commitment
+      options:
+        - Bite-sized (good in 15–30 minute sessions)
+        - An afternoon or two
+        - Longer / open-ended
+    validations:
+      required: true
+  - type: dropdown
+    id: intensity
+    attributes:
+      label: Emotional weight
+      options:
+        - Gentle
+        - Some heavier moments
+        - Heavy themes
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it help?
+      description: One or two sentences, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Content notes
+      description: Be specific (e.g. "death of a pet", "flashing lights"). Write "none" if there are none.
+    validations:
+      required: true

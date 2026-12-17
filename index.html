@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Save Point · mental health &amp; games</title>
+  <meta name="description" content="A gentle place to pause: game suggestions by mood, healthy play habits, con survival tips, and mental health resources for players.">
+  <meta property="og:title" content="Save Point · mental health & games">
+  <meta property="og:description" content="Game suggestions by mood, healthy play habits, and mental health resources for players.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <aside class="crisis" aria-label="Crisis support">
+    <p>
+      <strong>Need help right now?</strong>
+      In the US, call or text <a href="tel:988">988</a>.
+      Elsewhere, <a href="https://findahelpline.com" rel="noopener">find a helpline near you</a>.
+      In an emergency, call your local emergency number.
+    </p>
+  </aside>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#crystal"/></svg>
+        Save Point
+      </a>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#play-well">Play well</a></li>
+        <li><a href="#cons">At the con</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <svg class="hero-crystal" viewBox="0 0 32 32" aria-hidden="true"><use href="#crystal"/></svg>
+      <h1>Take a breath.<br>Your progress is saved.</h1>
+      <p class="lede">
+        Games can be a place to rest, connect, process hard things, or just feel a little better.
+        Save Point collects game suggestions by mood, habits for healthy play, and places to find real support.
+      </p>
+      <a class="button" href="#games">How are you feeling?</a>
+    </section>
+
+    <section id="games" class="section" aria-labelledby="games-title">
+      <div class="section-head">
+        <h2 id="games-title">How are you feeling?</h2>
+        <p>Pick a mood (or a few) and we'll suggest games that might fit. Every game lists content notes so you can choose what you're up for today.</p>
+      </div>
+
+      <div class="moods" role="group" aria-label="Moods" id="moods"></div>
+
+      <div class="filters">
+        <label>
+          Time I have
+          <select id="session">
+            <option value="">Any</option>
+            <option value="bite">Bite-sized (15–30 min)</option>
+            <option value="short">An afternoon or two</option>
+            <option value="long">I'm settling in</option>
+          </select>
+        </label>
+        <label>
+          Emotional weight
+          <select id="intensity">
+            <option value="">Any</option>
+            <option value="gentle">Gentle</option>
+            <option value="moderate">Some heavier moments</option>
+            <option value="heavy">Heavy themes</option>
+          </select>
+        </label>
+        <button type="button" class="link-button" id="reset">Clear all</button>
+      </div>
+
+      <p class="heavy-note" id="heavy-note" hidden>
+        Games that explore hard feelings can help you feel seen, but they aren't a substitute for support.
+        If something is weighing on you, consider <a href="#resources">talking to someone</a>.
+      </p>
+
+      <p class="count" id="count" aria-live="polite"></p>
+      <ul class="cards" id="cards"></ul>
+
+      <p class="suggest">
+        Know a game that belongs here?
+        <a href="https://github.com/clarkngo/save-point/issues/new?template=suggest-a-game.yml" rel="noopener">Suggest it on GitHub</a>.
+        Platforms are a starting point; check the store before you buy.
+      </p>
+    </section>
+
+    <section id="play-well" class="section alt" aria-labelledby="play-title">
+      <div class="section-head">
+        <h2 id="play-title">Play well</h2>
+        <p>Gaming is good for a lot of people. A few habits help keep it that way.</p>
+      </div>
+      <div class="tips">
+        <article class="tip">
+          <h3>Check in before and after</h3>
+          <p>Ask yourself how you feel before you start, then again when you stop. Feeling better, worse, or numb? That's useful information, not a judgment.</p>
+        </article>
+        <article class="tip">
+          <h3>Rest or avoid?</h3>
+          <p>Playing to recharge is great. If you notice you're playing to not think about something, that's a cue to be gentle with yourself and maybe reach out to someone.</p>
+        </article>
+        <article class="tip">
+          <h3>Set a soft stop</h3>
+          <p>Decide on a stopping point before you start: a timer, a chapter, a number of runs. Stop at a save point, not at 2&nbsp;a.m.</p>
+        </article>
+        <article class="tip">
+          <h3>Mind your body</h3>
+          <p>Water, food, stretching, and looking at something far away every so often. Sleep is the best buff there is.</p>
+        </article>
+        <article class="tip">
+          <h3>Curate your spaces</h3>
+          <p>Mute, block and report freely. Leave lobbies and servers that make you feel bad. You don't owe anyone your attention.</p>
+        </article>
+        <article class="tip">
+          <h3>It's okay to quit</h3>
+          <p>Dropping a game you're not enjoying, or turning on an assist or easy mode, is a choice, not a failure.</p>
+        </article>
+        <article class="tip">
+          <h3>Play together</h3>
+          <p>Co-op, a shared Discord call, or watching a friend play can be real connection. Loneliness is easier with company.</p>
+        </article>
+        <article class="tip">
+          <h3>Know the signs</h3>
+          <p>If gaming is crowding out sleep, work, school or relationships and you can't cut back, that's worth talking about with a professional.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cons" class="section" aria-labelledby="cons-title">
+      <div class="section-head">
+        <h2 id="cons-title">At the con</h2>
+        <p>Conventions are joyful and loud, crowded and long. A little planning goes a long way.</p>
+      </div>
+      <div class="con-grid">
+        <div class="con-rule">
+          <span class="big">6 · 2 · 1</span>
+          <p>The classic con rule, every day: at least <strong>6</strong> hours of sleep, <strong>2</strong> real meals, <strong>1</strong> shower.</p>
+        </div>
+        <ul class="checklist">
+          <li><strong>Find the quiet places first.</strong> Many big shows have a quiet or AFK room (at PAX, look for the one run by Take This). Know where it is before you need it.</li>
+          <li><strong>Pack for your senses.</strong> Earplugs, sunglasses, snacks, a water bottle, any meds, and a charger.</li>
+          <li><strong>Plan less than you think.</strong> Pick a couple of must-dos and leave room to wander or rest.</li>
+          <li><strong>Use the buddy system.</strong> Agree on check-in times and a meeting spot.</li>
+          <li><strong>Leave when you need to.</strong> Stepping out of a panel or a line to take a break is always allowed.</li>
+          <li><strong>Plan the comedown.</strong> Post-con blues are real. Give yourself an easy day after.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="resources" class="section alt" aria-labelledby="resources-title">
+      <div class="section-head">
+        <h2 id="resources-title">Resources</h2>
+        <p>If you're struggling, you don't have to figure it out alone. These are free and confidential.</p>
+      </div>
+      <div class="resources">
+        <article class="resource urgent">
+          <h3>988 Suicide &amp; Crisis Lifeline</h3>
+          <p>US. Call or text <a href="tel:988">988</a>, or chat at <a href="https://988lifeline.org" rel="noopener">988lifeline.org</a>. 24/7.</p>
+        </article>
+        <article class="resource urgent">
+          <h3>Crisis Text Line</h3>
+          <p>US. Text <strong>HOME</strong> to <a href="sms:741741">741741</a>. 24/7. <a href="https://www.crisistextline.org" rel="noopener">crisistextline.org</a></p>
+        </article>
+        <article class="resource urgent">
+          <h3>Find a Helpline</h3>
+          <p>Outside the US? Search free, confidential helplines by country at <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a>.</p>
+        </article>
+        <article class="resource">
+          <h3>The Trevor Project</h3>
+          <p>For LGBTQ+ young people. Call <a href="tel:18664887386">1-866-488-7386</a> or text <strong>START</strong> to <a href="sms:678678">678-678</a>. <a href="https://www.thetrevorproject.org" rel="noopener">thetrevorproject.org</a></p>
+        </article>
+        <article class="resource">
+          <h3>Trans Lifeline</h3>
+          <p>Peer support by and for trans people. US <a href="tel:18775658860">877-565-8860</a>. <a href="https://translifeline.org" rel="noopener">translifeline.org</a></p>
+        </article>
+        <article class="resource">
+          <h3>NAMI HelpLine</h3>
+          <p>Information, referrals and support (not a crisis line). <a href="tel:18009506264">1-800-950-6264</a>. <a href="https://www.nami.org/help" rel="noopener">nami.org/help</a></p>
+        </article>
+        <article class="resource">
+          <h3>Take This</h3>
+          <p>A nonprofit focused on mental health in the games industry and community: research, resources, and AFK rooms at shows. <a href="https://www.takethis.org" rel="noopener">takethis.org</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Save Point is an independent, volunteer-made project inspired by the work of
+      <a href="https://www.takethis.org" rel="noopener">Take This</a>. It is not affiliated with or endorsed by Take This.
+    </p>
+    <p>
+      Nothing here is medical advice. If you're worried about your mental health, please talk to a professional you trust.
+    </p>
+    <p><a href="https://github.com/clarkngo/save-point" rel="noopener">Source on GitHub</a> · Contributions welcome</p>
+  </footer>
+
+  <!-- Shared icon -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="crystal" viewBox="0 0 32 32">
+      <path d="M16 2 L26 13 L16 30 L6 13 Z" fill="currentColor" opacity=".9"/>
+      <path d="M16 2 L26 13 L16 13 Z" fill="#fff" opacity=".35"/>
+      <path d="M6 13 L16 13 L16 30 Z" fill="#000" opacity=".12"/>
+    </symbol>
+  </svg>
+
+  <script src="assets/js/games.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
