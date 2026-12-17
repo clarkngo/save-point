@@ -228,6 +228,11 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.01em; }
 }
 .card-top { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; align-self: start; }
 .card h3 { margin: 0; font-size: 1.15rem; }
+/* Reserve two lines for every title (when cards sit side by side) so titles,
+   platforms and everything below line up across the whole grid, not just per row. */
+@media (min-width: 640px) {
+  .card h3 { min-height: calc(2 * 1.2em); }
+}
 .year { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .platforms { color: var(--muted); font-size: .85rem; margin-top: .2rem; margin-bottom: .7rem; }
 .why { margin-top: 0; margin-bottom: 1rem; }
